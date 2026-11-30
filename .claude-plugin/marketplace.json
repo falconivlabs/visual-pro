@@ -1,11 +1,13 @@
 {
   "name": "visual-pro",
-  "owner": { "name": "Falconi.vlabs" },
+  "owner": {
+    "name": "Falconi.vlabs"
+  },
   "plugins": [
     {
       "name": "visual-pro",
       "source": "./plugin/visual-pro",
-      "description": "Visual PRO para alumnos: Visual Pro Editor y módulos de prompts (requiere clave de licencia)."
+      "description": "Visual PRO Plugin: plugin por módulos para crear vídeo con IA en Claude y Codex (edición, reels, carruseles, prompts para generadores de vídeo y más). Requiere clave de licencia. Creado por @falconi.vlabs."
     }
   ]
 }
